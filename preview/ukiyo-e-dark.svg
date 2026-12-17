@@ -1,0 +1,132 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="604" viewBox="0 0 1120 604" role="img" aria-label="Ukiyo-e Dark palette preview"><style>text{font-size:12px}.u,.g{font-family:-apple-system,'Helvetica Neue','Hiragino Sans','Noto Sans JP',sans-serif}.m{font-family:Menlo,Consolas,'Hiragino Sans',monospace;font-size:13px}</style><rect x="0" y="0" width="1120" height="604" rx="0" fill="#0E1A2B"/>
+<circle cx="22" cy="22" r="6" fill="#EC6A5E"/>
+<circle cx="42" cy="22" r="6" fill="#F4BF4F"/>
+<circle cx="62" cy="22" r="6" fill="#61C554"/>
+<rect x="330" y="10" width="460" height="24" rx="5" fill="#1F4E85" stroke="#2B4260" stroke-width="1"/>
+<text x="560" y="27" class="u" fill="#FFFFFF" text-anchor="middle" font-weight="400">PostgreSQL : edo : public.prints</text>
+<rect x="0" y="44" width="210" height="560" rx="0" fill="#0D1828"/>
+<rect x="12" y="56" width="186" height="24" rx="5" fill="#182A42" stroke="#2B4260" stroke-width="1"/>
+<text x="22" y="72" class="u" fill="#76879A" text-anchor="start" font-weight="400">Search for item...</text>
+<text x="16" y="104" class="u" fill="#8393A5" text-anchor="start" font-weight="600">Tables</text>
+<rect x="20" y="121" width="10" height="10" rx="2" fill="none" stroke="#8FBEDD" stroke-width="1"/>
+<text x="38" y="130" class="u" fill="#FFFFFF" text-anchor="start" font-weight="400">artists</text>
+<rect x="8" y="140" width="194" height="24" rx="5" fill="#244464"/>
+<rect x="20" y="147" width="10" height="10" rx="2" fill="none" stroke="#8FBEDD" stroke-width="1"/>
+<text x="38" y="156" class="u" fill="#FFFFFF" text-anchor="start" font-weight="400">prints</text>
+<rect x="20" y="173" width="10" height="10" rx="2" fill="none" stroke="#8FBEDD" stroke-width="1"/>
+<text x="38" y="182" class="u" fill="#FFFFFF" text-anchor="start" font-weight="400">publishers</text>
+<rect x="20" y="199" width="10" height="10" rx="2" fill="none" stroke="#8FBEDD" stroke-width="1"/>
+<text x="38" y="208" class="u" fill="#FFFFFF" text-anchor="start" font-weight="400">series</text>
+<rect x="20" y="225" width="10" height="10" rx="2" fill="none" stroke="#8FBEDD" stroke-width="1"/>
+<text x="38" y="234" class="u" fill="#FFFFFF" text-anchor="start" font-weight="400">woodblocks</text>
+<rect x="210.0" y="44" width="303.3333333333333" height="30" rx="0" fill="#244464"/>
+<text x="361.66666666666663" y="64" class="u" fill="#FFFFFF" text-anchor="middle" font-weight="400">SQL Query</text>
+<rect x="513.3333333333333" y="44" width="303.3333333333333" height="30" rx="0" fill="#0D1828"/>
+<text x="664.9999999999999" y="64" class="u" fill="#A9B4BE" text-anchor="middle" font-weight="400">prints</text>
+<rect x="816.6666666666666" y="44" width="303.3333333333333" height="30" rx="0" fill="#1B3049"/>
+<text x="968.3333333333333" y="64" class="u" fill="#A9B4BE" text-anchor="middle" font-weight="400">artists</text>
+<rect x="210" y="74" width="910" height="236" rx="0" fill="#122034"/>
+<rect x="250" y="108" width="870" height="154" rx="0" fill="#182C45"/>
+<rect x="258" y="211" width="188" height="21" rx="0" fill="#264A6B"/>
+<text x="238" y="100" class="m" fill="#8393A5" text-anchor="end" font-weight="400">1</text>
+<text x="258" y="100" class="m" xml:space="preserve"><tspan fill="#8AA882">-- 富嶽三十六景 Thirty-six Views of Mount Fuji</tspan></text>
+<text x="238" y="125" class="m" fill="#8393A5" text-anchor="end" font-weight="400">2</text>
+<text x="258" y="125" class="m" xml:space="preserve"><tspan fill="#7FB2DA">SELECT</tspan><tspan fill="#E8DEC5"> p.</tspan><tspan fill="#9CCFC9">title</tspan><tspan fill="#E8DEC5">, a.</tspan><tspan fill="#9CCFC9">name</tspan><tspan fill="#E8DEC5"> </tspan><tspan fill="#7FB2DA">AS</tspan><tspan fill="#E8DEC5"> </tspan><tspan fill="#F0A58F">&quot;artist&quot;</tspan><tspan fill="#E8DEC5">,</tspan></text>
+<text x="238" y="150" class="m" fill="#8393A5" text-anchor="end" font-weight="400">3</text>
+<text x="258" y="150" class="m" xml:space="preserve"><tspan fill="#E8DEC5">       </tspan><tspan fill="#C3A0D0">COUNT</tspan><tspan fill="#E8DEC5">(*) </tspan><tspan fill="#7FB2DA">AS</tspan><tspan fill="#E8DEC5"> </tspan><tspan fill="#9CCFC9">impressions</tspan></text>
+<text x="238" y="175" class="m" fill="#8393A5" text-anchor="end" font-weight="400">4</text>
+<text x="258" y="175" class="m" xml:space="preserve"><tspan fill="#7FB2DA">FROM</tspan><tspan fill="#E8DEC5"> </tspan><tspan fill="#9CCFC9">prints</tspan><tspan fill="#E8DEC5"> p </tspan><tspan fill="#7FB2DA">JOIN</tspan><tspan fill="#E8DEC5"> </tspan><tspan fill="#9CCFC9">artists</tspan><tspan fill="#E8DEC5"> a </tspan><tspan fill="#7FB2DA">ON</tspan><tspan fill="#E8DEC5"> a.</tspan><tspan fill="#9CCFC9">id</tspan><tspan fill="#E8DEC5"> = p.</tspan><tspan fill="#9CCFC9">artist_id</tspan></text>
+<text x="238" y="200" class="m" fill="#8393A5" text-anchor="end" font-weight="400">5</text>
+<text x="258" y="200" class="m" xml:space="preserve"><tspan fill="#7FB2DA">WHERE</tspan><tspan fill="#E8DEC5"> a.</tspan><tspan fill="#9CCFC9">name</tspan><tspan fill="#E8DEC5"> = </tspan><tspan fill="#EE8F78">&#x27;葛飾北斎&#x27;</tspan><tspan fill="#E8DEC5"> </tspan><tspan fill="#7FB2DA">AND</tspan><tspan fill="#E8DEC5"> p.</tspan><tspan fill="#9CCFC9">year</tspan><tspan fill="#E8DEC5"> &gt;= </tspan><tspan fill="#E9B44C">1830</tspan></text>
+<text x="238" y="225" class="m" fill="#8393A5" text-anchor="end" font-weight="400">6</text>
+<text x="258" y="225" class="m" xml:space="preserve"><tspan fill="#7FB2DA">GROUP BY</tspan><tspan fill="#E8DEC5"> p.</tspan><tspan fill="#9CCFC9">title</tspan><tspan fill="#E8DEC5">, a.</tspan><tspan fill="#9CCFC9">name</tspan></text>
+<text x="238" y="250" class="m" fill="#8393A5" text-anchor="end" font-weight="400">7</text>
+<text x="258" y="250" class="m" xml:space="preserve"><tspan fill="#7FB2DA">LIMIT</tspan><tspan fill="#E8DEC5"> </tspan><tspan fill="#E9B44C">36</tspan><tspan fill="#E8DEC5">;</tspan></text>
+<text x="238" y="275" class="m" fill="#8393A5" text-anchor="end" font-weight="400">8</text>
+<text x="238" y="300" class="m" fill="#8393A5" text-anchor="end" font-weight="400">9</text>
+<text x="258" y="300" class="m" xml:space="preserve"><tspan fill="#7FB2DA">SELECT</tspan><tspan fill="#E8DEC5"> * </tspan><tspan fill="#7FB2DA">FROM</tspan><tspan fill="#E8DEC5"> </tspan><tspan fill="#E0B070">`series`</tspan><tspan fill="#E8DEC5">;</tspan></text>
+<rect x="210" y="310" width="910" height="26" rx="0" fill="#182A42"/>
+<text x="220" y="327" class="u" fill="#E8DEC5" text-anchor="start" font-weight="600">id</text>
+<text x="280" y="327" class="u" fill="#E8DEC5" text-anchor="start" font-weight="600">title</text>
+<text x="560" y="327" class="u" fill="#E8DEC5" text-anchor="start" font-weight="600">artist_id</text>
+<text x="670" y="327" class="u" fill="#E8DEC5" text-anchor="start" font-weight="600">year</text>
+<text x="760" y="327" class="u" fill="#E8DEC5" text-anchor="start" font-weight="600">published_at</text>
+<text x="950" y="327" class="u" fill="#E8DEC5" text-anchor="start" font-weight="600">status</text>
+<rect x="210" y="336" width="910" height="28" rx="0" fill="#14253B"/>
+<text x="220" y="354" class="g" fill="#8FBEDD" text-anchor="start" font-weight="400">1</text>
+<text x="280" y="354" class="g" fill="#E8DEC5" text-anchor="start" font-weight="400">神奈川沖浪裏</text>
+<text x="560" y="354" class="g" fill="#8FBEDD" text-anchor="start" font-weight="400">1</text>
+<text x="670" y="354" class="g" fill="#8FBEDD" text-anchor="start" font-weight="400">1831</text>
+<text x="760" y="354" class="g" fill="#A9C08F" text-anchor="start" font-weight="400">1831-01-01 00:00:00</text>
+<text x="950" y="354" class="g" fill="#E0B070" text-anchor="start" font-weight="400">available</text>
+<rect x="210" y="364" width="910" height="28" rx="0" fill="#6E5220"/>
+<text x="220" y="382" class="g" fill="#8FBEDD" text-anchor="start" font-weight="400">2</text>
+<text x="280" y="382" class="g" fill="#E8DEC5" text-anchor="start" font-weight="400">凱風快晴</text>
+<text x="560" y="382" class="g" fill="#8FBEDD" text-anchor="start" font-weight="400">1</text>
+<text x="670" y="382" class="g" fill="#8FBEDD" text-anchor="start" font-weight="400">1831</text>
+<text x="760" y="382" class="g" fill="#A9C08F" text-anchor="start" font-weight="400">1831-01-01 00:00:00</text>
+<text x="950" y="382" class="g" fill="#E0B070" text-anchor="start" font-weight="400">available</text>
+<rect x="210" y="392" width="910" height="28" rx="0" fill="#14253B"/>
+<text x="220" y="410" class="g" fill="#8FBEDD" text-anchor="start" font-weight="400">3</text>
+<text x="280" y="410" class="g" fill="#E8DEC5" text-anchor="start" font-weight="400">山下白雨</text>
+<text x="560" y="410" class="g" fill="#8FBEDD" text-anchor="start" font-weight="400">1</text>
+<text x="670" y="410" class="g" fill="#8FBEDD" text-anchor="start" font-weight="400">1831</text>
+<text x="760" y="410" class="g" fill="#A9C08F" text-anchor="start" font-weight="400">1831-01-01 00:00:00</text>
+<text x="950" y="410" class="g" fill="#E0B070" text-anchor="start" font-weight="400">reserved</text>
+<rect x="210" y="420" width="910" height="28" rx="0" fill="#3E5A36"/>
+<text x="220" y="438" class="g" fill="#8FBEDD" text-anchor="start" font-weight="400">4</text>
+<text x="280" y="438" class="g" fill="#E8DEC5" text-anchor="start" font-weight="400">大はしあたけの夕立</text>
+<text x="560" y="438" class="g" fill="#8FBEDD" text-anchor="start" font-weight="400">2</text>
+<text x="670" y="438" class="g" fill="#8FBEDD" text-anchor="start" font-weight="400">1857</text>
+<text x="760" y="438" class="g" fill="#A9C08F" text-anchor="start" font-weight="400">1857-09-01 00:00:00</text>
+<text x="950" y="438" class="g" fill="#E0B070" text-anchor="start" font-weight="400">available</text>
+<rect x="210" y="448" width="910" height="28" rx="0" fill="#14253B"/>
+<text x="220" y="466" class="g" fill="#8FBEDD" text-anchor="start" font-weight="400">5</text>
+<text x="280" y="466" class="g" fill="#E8DEC5" text-anchor="start" font-weight="400">亀戸梅屋舗</text>
+<text x="560" y="466" class="g" fill="#8FBEDD" text-anchor="start" font-weight="400">2</text>
+<text x="670" y="466" class="g" fill="#8FBEDD" text-anchor="start" font-weight="400">1857</text>
+<text x="760" y="466" class="g" fill="#A9C08F" text-anchor="start" font-weight="400">1857-11-01 00:00:00</text>
+<text x="950" y="466" class="g" fill="#E0B070" text-anchor="start" font-weight="400">sold</text>
+<rect x="210" y="476" width="910" height="28" rx="0" fill="#7A302C"/>
+<text x="220" y="494" class="g" fill="#8FBEDD" text-anchor="start" font-weight="400">6</text>
+<text x="280" y="494" class="g" fill="#E8DEC5" text-anchor="start" font-weight="400">三代目大谷鬼次の奴江戸兵衛</text>
+<text x="560" y="494" class="g" fill="#8FBEDD" text-anchor="start" font-weight="400">3</text>
+<text x="670" y="494" class="g" fill="#8FBEDD" text-anchor="start" font-weight="400">1794</text>
+<text x="760" y="494" class="g" fill="#A9C08F" text-anchor="start" font-weight="400">1794-05-01 00:00:00</text>
+<text x="950" y="494" class="g" fill="#E0B070" text-anchor="start" font-weight="400">sold</text>
+<rect x="210" y="504" width="910" height="28" rx="0" fill="#14253B"/>
+<text x="220" y="522" class="g" fill="#8FBEDD" text-anchor="start" font-weight="400">7</text>
+<text x="280" y="522" class="g" fill="#E8DEC5" text-anchor="start" font-weight="400">ビードロを吹く娘</text>
+<text x="560" y="522" class="g" fill="#8FBEDD" text-anchor="start" font-weight="400">4</text>
+<text x="670" y="522" class="g" fill="#8FBEDD" text-anchor="start" font-weight="400">1790</text>
+<text x="760" y="522" class="g" fill="#76879A" text-anchor="start" font-weight="400">NULL</text>
+<text x="950" y="522" class="g" fill="#E0B070" text-anchor="start" font-weight="400">available</text>
+<rect x="210" y="532" width="910" height="28" rx="0" fill="#101E31"/>
+<text x="220" y="550" class="g" fill="#8FBEDD" text-anchor="start" font-weight="400">8</text>
+<text x="280" y="550" class="g" fill="#E8DEC5" text-anchor="start" font-weight="400">深川洲崎十万坪</text>
+<text x="560" y="550" class="g" fill="#8FBEDD" text-anchor="start" font-weight="400">2</text>
+<text x="670" y="550" class="g" fill="#8FBEDD" text-anchor="start" font-weight="400">1857</text>
+<text x="760" y="550" class="g" fill="#A9C08F" text-anchor="start" font-weight="400">1857-05-01 00:00:00</text>
+<text x="950" y="550" class="g" fill="#E0B070" text-anchor="start" font-weight="400">reserved</text>
+<path d="M269.5 310V560" stroke="#22364F"/>
+<path d="M549.5 310V560" stroke="#22364F"/>
+<path d="M659.5 310V560" stroke="#22364F"/>
+<path d="M749.5 310V560" stroke="#22364F"/>
+<path d="M939.5 310V560" stroke="#22364F"/>
+<path d="M1119.5 310V560" stroke="#22364F"/>
+<rect x="271" y="449" width="278" height="26" rx="0" fill="none" stroke="#E0664A" stroke-width="2"/>
+<rect x="210" y="560" width="910" height="44" rx="0" fill="#0E1A2B"/>
+<rect x="222" y="570" width="80" height="24" rx="5" fill="#182A42" stroke="#2B4260" stroke-width="1"/>
+<text x="262" y="586" class="u" fill="#FFFFFF" text-anchor="middle" font-weight="400">Data</text>
+<rect x="306" y="570" width="80" height="24" rx="5" fill="#0D1828" stroke="#2B4260" stroke-width="1"/>
+<text x="346" y="586" class="u" fill="#A9B4BE" text-anchor="middle" font-weight="400">Structure</text>
+<text x="1100" y="586" class="u" fill="#8393A5" text-anchor="end" font-weight="400">8 rows</text>
+<rect x="430" y="572" width="26" height="20" rx="4" fill="#E0664A"/>
+<rect x="464" y="572" width="26" height="20" rx="4" fill="#E9B44C"/>
+<rect x="498" y="572" width="26" height="20" rx="4" fill="#5B9BD0"/>
+<rect x="532" y="572" width="26" height="20" rx="4" fill="#86A86A"/>
+<rect x="566" y="572" width="26" height="20" rx="4" fill="#B08CC4"/>
+<path d="M210 44V604" stroke="#07101C" fill="none"/>
+<path d="M0 44H1120" stroke="#07101C" fill="none"/>
+<path d="M210 310H1120" stroke="#07101C" fill="none"/>
+<path d="M210 560H1120" stroke="#07101C" fill="none"/></svg>
